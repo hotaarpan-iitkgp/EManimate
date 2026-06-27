@@ -1,0 +1,8 @@
+{
+  "name": "EM Animator",
+  "description": "An interactive 3D pedagogical visualization showing how fundamental electromagnetic laws evolve step-by-step from a single wire into continuous DC, AC Induction, and Synchronous motors.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
